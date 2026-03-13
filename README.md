@@ -30,10 +30,10 @@ Profit = Revenue - Expenses
 - Monthly Profit Analysis
 
 ## 🎥 Project Video Explanation
-Video Link: (Paste your LinkedIn or YouTube video link here)
+Video Link: https://www.linkedin.com/posts/nitil-kumar-790635294_codealpha-powerbi-dataanalytics-ugcPost-7438085596931219456-9u84?utm_source=share&utm_medium=member_android&rcm=ACoAAEdI4RwBsAr2XLnG02jZBO9Gf0fh8HHn_08
 
 ## 📷 Dashboard Screenshot
-(Add dashboard.png image here)
+https://1drv.ms/b/c/52764d9411d5ce84/IQBImYEXHTCdRLSS1mGXusCyAaHZrOPOcCZQqnzYRD6u6LQ?e=CezfdH
 
 ## 👨‍💻 Author
 Nitil kumar
