@@ -36,5 +36,5 @@ Video Link: (Paste your LinkedIn or YouTube video link here)
 (Add dashboard.png image here)
 
 ## 👨‍💻 Author
-Nitin Lodhi
+Nitil kumar
 Power BI Intern – CodeAlpha
